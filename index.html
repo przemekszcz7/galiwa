@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="pl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stajnia Galiwa — Kameralna Stajnia Koni w Skrzeszewie</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Stajnia Galiwa to wyjątkowe, kameralne miejsce stworzone z miłości i szacunku do koni. Zapraszamy na świadomą pracę z końmi, relacyjne jeździectwo i bezpieczny pierwszy kontakt dla dzieci. Skrzeszew, Janiny 75a." />
+    <meta name="keywords" content="stajnia galiwa, stajnia skrzeszew, jazda konna warszawa, jazda konna legionowo, jeździectwo naturalne, nauka jazdy konnej, konie dla dzieci, pensjonat dla koni" />
+    <meta name="author" content="Stajnia Galiwa" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.facebook.com/StajniaGaliwa" />
+    <meta property="og:title" content="Stajnia Galiwa — Kameralna Stajnia Koni" />
+    <meta property="og:description" content="Miejsce stworzone z miłości do koni. Promujemy jeździectwo partnerskie i empatyczne, oparte na zaufaniu i szacunku." />
+    <meta property="og:image" content="https://i.ibb.co/7xFtwgc9/482238655-1192177982916260-844747665300790949-n.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/hRRRXv5y/305484637-497903405677058-6442504803580191705-n.jpg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS v3 via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                wood: '#8c6239',       // Drewno - ciepły brąz
+                woodLight: '#a67c52',
+                woodDark: '#5c3d21',
+                sage: '#6e8c68',       // Zieleń szałwiowa
+                sageLight: '#a3bfa2',
+                sageDark: '#3b5236',
+                forest: '#1b2e1a',     // Głęboka leśna zieleń
+                forestDark: '#0e1a0d',
+                beige: '#fcfaf5',      // Delikatny, ciepły beż (tło)
+                sand: '#f5efe4',       // Piasek (akcent tła)
+                sandDark: '#e3d6be',
+                terracotta: '#c97a53',  // Ceglasty akcent
+                terracottaLight: '#dec3b6',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Inter"', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Lucide Icons Browser Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Premium Styles -->
+    <style>
+      /* Smooth transitions for links */
+      a, button {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #fcfaf5;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #6e8c68;
+        border-radius: 5px;
+        border: 2px solid #fcfaf5;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #3b5236;
+      }
+
+      /* Scroll reveal initial state */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Hero Ken Burns effect */
+      @keyframes kenburns {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.06); }
+        100% { transform: scale(1); }
+      }
+      .ken-burns {
+        animation: kenburns 30s infinite ease-in-out;
+      }
+
+      /* Soft overlay pattern */
+      .bg-grain {
+        background-image: radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 0);
+        background-size: 24px 24px;
+      }
+    </style>
+  </head>
+  
+  <body class="bg-brand-beige text-slate-800 font-sans antialiased bg-grain selection:bg-brand-sage/30 selection:text-brand-forest">
+
+    <!-- Top Info Bar -->
+    <div id="top-bar" class="bg-brand-forest text-brand-beige/90 text-xs py-2 px-4 border-b border-white/5 hidden md:block">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-6">
+          <span class="flex items-center gap-1.5 font-medium">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-sageLight"></i>
+            Janiny 75a, Skrzeszew 05-124
+          </span>
+          <a href="tel:+48691022322" class="flex items-center gap-1.5 hover:text-white transition-colors">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-sageLight"></i>
+            691 022 322
+          </a>
+          <a href="mailto:stajnia.galiwa@gmail.com" class="flex items-center gap-1.5 hover:text-white transition-colors">
+            <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-sageLight"></i>
+            stajnia.galiwa@gmail.com
+          </a>
+        </div>
+        <div class="flex items-center gap-4">
+          <span class="text-brand-sageLight/80">Kameralna stajnia z miłości do koni</span>
+          <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors" title="Facebook Galiwa">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header id="main-header" class="sticky top-0 z-40 transition-all duration-300 bg-brand-beige/95 backdrop-blur-md border-b border-transparent py-4 px-4 md:px-8">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        
+        <!-- Logo Brand -->
+        <a href="#" class="flex items-center gap-3.5 group">
+          <div class="relative w-12 h-12 rounded-full overflow-hidden border border-brand-sage/30 shadow-sm group-hover:scale-105 transition-transform">
+            <img src="https://i.ibb.co/hRRRXv5y/305484637-497903405677058-6442504803580191705-n.jpg" alt="Logo Stajnia Galiwa" class="w-full h-full object-cover" />
+          </div>
+          <div>
+            <span class="block font-serif text-xl md:text-2xl font-bold text-brand-forest tracking-tight leading-none group-hover:text-brand-sage transition-colors">
+              Stajnia Galiwa
+            </span>
+            <span class="block text-[10px] tracking-widest text-brand-wood uppercase mt-0.5 font-semibold">
+              Konie & Natura
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-slate-700">
+          <a href="#o-nas" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">O nas</a>
+          <a href="#nasze-podejscie" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Podejście</a>
+          <a href="#kadra" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Instruktorzy</a>
+          <a href="#dla-dzieci" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Dla dzieci</a>
+          <a href="#opinie" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Opinie</a>
+          <a href="#galeria" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Galeria</a>
+          <a href="#kontakt" class="hover:text-brand-sage transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-brand-sage hover:after:w-full after:transition-all">Kontakt</a>
+        </nav>
+
+        <!-- Call to Action Link / Social button -->
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-full bg-brand-sand hover:bg-brand-sage/20 text-brand-forest transition-all" title="Odwiedź Facebook Galiwa">
+            <i data-lucide="facebook" class="w-5 h-5"></i>
+          </a>
+          <a href="tel:+48691022322" class="flex items-center gap-2 bg-brand-forest text-brand-beige px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider hover:bg-brand-sage hover:text-white hover:shadow-md transition-all">
+            <i data-lucide="phone-call" class="w-4 h-4 text-brand-sageLight"></i>
+            Zadzwoń teraz
+          </a>
+        </div>
+
+        <!-- Mobile Menu Trigger -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-forest hover:text-brand-sage transition-colors focus:outline-none" aria-label="Otwórz menu mobilne">
+          <i id="menu-icon" data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full bg-brand-beige border-b border-brand-sand shadow-lg py-6 px-4 flex flex-col gap-4 animate-fade-in z-50">
+        <a href="#o-nas" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">O nas</a>
+        <a href="#nasze-podejscie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Podejście</a>
+        <a href="#kadra" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Instruktorzy</a>
+        <a href="#dla-dzieci" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Dla dzieci</a>
+        <a href="#opinie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Opinie</a>
+        <a href="#galeria" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Galeria</a>
+        <a href="#kontakt" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Kontakt</a>
+        
+        <div class="h-px bg-slate-200 my-2"></div>
+        
+        <div class="flex items-center justify-between gap-4 py-2 px-3">
+          <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-700 font-medium">
+            <i data-lucide="facebook" class="w-5 h-5 text-blue-600"></i>
+            Nasz Facebook
+          </a>
+          <a href="tel:+48691022322" class="flex items-center gap-1.5 bg-brand-sage text-white px-4 py-2 rounded-xl text-sm font-semibold">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            Zadzwoń
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[90vh] md:min-h-[85vh] lg:min-h-[92vh] flex items-center pt-8 pb-16 md:py-16 px-4 md:px-8 overflow-hidden bg-gradient-to-br from-brand-beige via-brand-beige to-brand-sand/40">
+      
+      <!-- Ambient Decorative background shapes -->
+      <div class="absolute top-[-10%] right-[-5%] w-[400px] h-[400px] rounded-full bg-brand-sage/5 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-[5%] left-[-10%] w-[350px] h-[350px] rounded-full bg-brand-wood/5 blur-2xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center relative z-10">
+        
+        <!-- Text side -->
+        <div class="lg:col-span-7 flex flex-col justify-center order-2 lg:order-1 text-center lg:text-left">
+          
+          <!-- Subtle Top Label -->
+          <div class="inline-flex items-center justify-center lg:justify-start gap-2 mb-6 self-center lg:self-start bg-brand-sage/10 text-brand-sageDark px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider shadow-sm">
+            <span>🐴</span>
+            <span>Kameralna Stajnia Koni</span>
+          </div>
+
+          <!-- Main Title -->
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-brand-forest tracking-tight leading-[1.1] mb-6">
+            Stajnia Galiwa
+          </h1>
+          
+          <!-- Catchy Subheading -->
+          <p class="font-serif text-xl sm:text-2xl text-brand-woodDark italic font-medium mb-6">
+            Miejsce stworzone z miłości do koni
+          </p>
+
+          <!-- Origin of Name Badge Box -->
+          <div class="bg-white/65 backdrop-blur-sm border-l-4 border-brand-sage p-5 rounded-r-2xl mb-8 shadow-sm text-slate-700 text-left">
+            <span class="block text-xs font-bold uppercase tracking-wider text-brand-sageDark mb-1">Odkryj naszą nazwę</span>
+            <p class="text-sm leading-relaxed">
+              <strong>Galiwa</strong> — nazwa pochodzi od imion dwóch wyjątkowych klaczy, a jednocześnie jest nazwą pięknej odmiany jabłek. 🍎
+            </p>
+          </div>
+
+          <!-- Description -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-10 max-w-xl mx-auto lg:mx-0">
+            Nasza stajnia powstała z pasji. Tworzymy miejsce, gdzie konie i ludzie mogą rozwijać się w bezpiecznej atmosferze szacunku, zaufania i wzajemnego zrozumienia.
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#o-nas" class="group flex items-center justify-center gap-2 bg-brand-sage hover:bg-brand-sageDark text-white px-8 py-4 rounded-full font-semibold text-sm tracking-wide shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all">
+              Poznaj nas
+              <i data-lucide="arrow-down" class="w-4 h-4 group-hover:translate-y-1 transition-transform"></i>
+            </a>
+            <a href="#kontakt" class="flex items-center justify-center gap-2 bg-transparent hover:bg-brand-sand border border-brand-wood text-brand-woodDark px-8 py-4 rounded-full font-semibold text-sm tracking-wide hover:-translate-y-0.5 transition-all">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              Skontaktuj się
+            </a>
+          </div>
+
+
+
+        </div>
+
+        <!-- Image Side with artistic styling -->
+        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center relative">
+          
+          <!-- Background frame borders -->
+          <div class="absolute inset-0 bg-brand-woodLight/10 rounded-[2.5rem] transform rotate-3 scale-105 pointer-events-none"></div>
+          <div class="absolute inset-0 bg-brand-sage/10 rounded-[2.5rem] transform -rotate-3 scale-102 pointer-events-none"></div>
+
+          <!-- Active Hero Image Card -->
+          <div class="relative w-full aspect-[4/5] sm:max-w-md lg:max-w-none rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white z-10">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent z-10 pointer-events-none"></div>
+            
+            <!-- Ken burns animating image -->
+            <img src="https://i.ibb.co/7xFtwgc9/482238655-1192177982916260-844747665300790949-n.jpg" alt="Konie w Stajni Galiwa" class="w-full h-full object-cover ken-burns" />
+            
+            <!-- Floating Image Badge -->
+            <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl flex items-center gap-3 shadow-md z-20">
+              <div class="bg-brand-sage text-white p-2.5 rounded-xl">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-brand-wood uppercase font-bold tracking-wider">Nasza misja</p>
+                <p class="text-sm font-serif font-bold text-brand-forest leading-tight">Szacunek, wolność i bliskość natury</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTRO BENEFITS BANNER (BENTO-STYLE) -->
+    <section class="py-12 bg-white border-y border-brand-sand">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+          
+          <!-- Item 1 -->
+          <div class="flex flex-col md:flex-row items-center md:items-start gap-4 p-4 hover:bg-brand-beige/50 rounded-2xl transition-all">
+            <div class="w-12 h-12 flex-shrink-0 bg-brand-sage/15 text-brand-sageDark rounded-xl flex items-center justify-center">
+              <i data-lucide="leaf" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-serif text-lg font-bold text-brand-forest mb-1.5">Harmonia z naturą</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Spokojna, zielona okolica w Skrzeszewie sprzyjająca odpoczynkowi ludzi i koni.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="flex flex-col md:flex-row items-center md:items-start gap-4 p-4 hover:bg-brand-beige/50 rounded-2xl transition-all">
+            <div class="w-12 h-12 flex-shrink-0 bg-brand-wood/15 text-brand-woodDark rounded-xl flex items-center justify-center">
+              <i data-lucide="heart" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-serif text-lg font-bold text-brand-forest mb-1.5">Wysoki dobrostan</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Konie pod stałą, troskliwą opieką, żyjące w naturalnych dla nich warunkach stada.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="flex flex-col md:flex-row items-center md:items-start gap-4 p-4 hover:bg-brand-beige/50 rounded-2xl transition-all">
+            <div class="w-12 h-12 flex-shrink-0 bg-brand-terracotta/15 text-brand-terracotta rounded-xl flex items-center justify-center">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-serif text-lg font-bold text-brand-forest mb-1.5">Świadoma nauka</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Wiedza oparta na nauce o zachowaniu koni i bezpieczne metody treningowe.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: O NAS (ABOUT US) -->
+    <section id="o-nas" class="py-20 md:py-28 px-4 md:px-8 bg-brand-beige reveal">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-sageDark font-extrabold block mb-2">Nasza Historia</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            O Stajni Galiwa
+          </h2>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Image grid/mosaic left side -->
+          <div class="lg:col-span-6 grid grid-cols-2 gap-4 relative">
+            <div class="absolute inset-0 bg-brand-sage/5 rounded-3xl -m-4 pointer-events-none"></div>
+            
+            <div class="space-y-4">
+              <!-- Card 1 -->
+              <div class="rounded-3xl overflow-hidden shadow-md aspect-[4/5] relative group">
+                <img src="https://i.ibb.co/PGDF2gRk/495998703-1254381510029240-3973372644610777607-n.jpg" alt="Koń w Galiwie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                <div class="absolute inset-0 bg-black/10"></div>
+              </div>
+              
+              <!-- Subtle decorative stat -->
+              <div class="bg-brand-forest text-brand-beige p-6 rounded-3xl shadow-sm text-center">
+                <span class="block font-serif text-3xl md:text-4xl font-bold text-brand-sageLight">Pasja</span>
+                <span class="text-[10px] text-brand-sageLight uppercase tracking-widest block mt-1 font-semibold">U Podstaw Wszystkiego</span>
+              </div>
+            </div>
+
+            <div class="space-y-4 pt-8">
+              <!-- Elegant brand statement card -->
+              <div class="bg-brand-sand text-brand-woodDark p-6 rounded-3xl shadow-inner border border-brand-sandDark/40">
+                <p class="font-serif italic text-sm leading-relaxed">
+                  "Konie uczą nas cierpliwości, prawdy i słuchania bez słów. To nie sport, to partnerstwo na całe życie."
+                </p>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="rounded-3xl overflow-hidden shadow-md aspect-[4/5] relative group">
+                <img src="https://i.ibb.co/S4vXZRYy/496128302-1254387086695349-2954821425947191454-n.jpg" alt="Konie w stadzie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                <div class="absolute inset-0 bg-black/10"></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Description content right side -->
+          <div class="lg:col-span-6 space-y-8">
+            
+            <p class="font-serif text-2xl text-brand-woodDark leading-relaxed">
+              Stajnia Galiwa to miejsce stworzone dla osób, które wierzą, że prawdziwa relacja z koniem zaczyna się od zrozumienia.
+            </p>
+
+            <div class="space-y-6 text-slate-600 leading-relaxed">
+              <p>
+                Nasza stajnia to owoc głębokiej pasji i marzeń o stworzeniu oazy, w której czas płynie wolniej, a w centrum uwagi zawsze stoi dobrostan zwierząt. Zależy nam na tym, aby każdy odwiedzający nas jeździec — niezależnie od stopnia zaawansowania — uczył się przede wszystkim języka koni.
+              </p>
+              
+              <p class="border-l-4 border-brand-sage pl-4 italic text-slate-700">
+                Promujemy jeździectwo partnerskie i empatyczne, oparte na aktualnej wiedzy naukowej oraz świadomej pracy z końmi z ziemi i z siodła.
+              </p>
+
+              <p>
+                Dbamy o naturalny dobrostan naszych koni: ruch na świeżym powietrzu, kontakt socjalny w stadzie oraz stały dostęp do paszy objętościowej. Dzięki temu nasze konie są zrównoważone psychicznie, szczęśliwe i chętne do współpracy z człowiekiem. Tworzymy spokojną przestrzeń, w której każdy może poczuć tę wyjątkową, pierwotną więź z tymi niezwykłymi zwierzętami.
+              </p>
+            </div>
+
+            <!-- Key points bullet list with Lucide icons -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-sage/15 flex items-center justify-center text-brand-sageDark">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium text-slate-700">Empatyczny trening</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-sage/15 flex items-center justify-center text-brand-sageDark">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium text-slate-700">Szerokie pastwiska</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-sage/15 flex items-center justify-center text-brand-sageDark">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium text-slate-700">Zgodność z naturą konia</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-sage/15 flex items-center justify-center text-brand-sageDark">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium text-slate-700">Zrównoważona nauka</span>
+              </div>
+            </div>
+
+            <div class="pt-6">
+              <a href="#kontakt" class="inline-flex items-center gap-2 text-brand-woodDark font-bold hover:text-brand-sage group transition-colors">
+                Chcesz nas odwiedzić? Skontaktuj się z nami
+                <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1.5 transition-transform"></i>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: NASZE PODEJŚCIE (OUR APPROACH) -->
+    <section id="nasze-podejscie" class="py-20 md:py-28 px-4 md:px-8 bg-brand-sand/40 relative reveal">
+      
+      <div class="max-w-7xl mx-auto relative z-10">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-woodDark font-extrabold block mb-2">Filozofia Galiwa</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            Jeździectwo Oparte na Relacji
+          </h2>
+          <p class="text-slate-600 mt-3 font-medium">Nie skupiamy się wyłącznie na nauce jazdy.</p>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Column 1: Core Teachings Grid (Left) -->
+          <div class="lg:col-span-7 order-2 lg:order-1 space-y-6">
+            
+            <p class="text-slate-700 text-lg leading-relaxed mb-6 font-medium">
+              Uczymy patrzeć na świat oczami konia. Nasz program szkoleniowy łączy klasyczną sztukę jeździecką z nowoczesną etologią i biomechaniką konia, kładąc nacisk na:
+            </p>
+
+            <!-- Grid of Core Teachings -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Card 1 -->
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-sand hover:shadow-md transition-shadow">
+                <div class="w-10 h-10 rounded-xl bg-brand-sage/10 text-brand-sageDark flex items-center justify-center mb-4">
+                  <span class="font-bold">✔</span>
+                </div>
+                <h3 class="font-serif font-bold text-lg text-brand-forest mb-2">Komunikacja z koniem</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Nauka odczytywania mowy ciała konia oraz wysyłania jasnych, zrozumiałych dla niego sygnałów na ziemi i w siodle.
+                </p>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-sand hover:shadow-md transition-shadow">
+                <div class="w-10 h-10 rounded-xl bg-brand-sage/10 text-brand-sageDark flex items-center justify-center mb-4">
+                  <span class="font-bold">✔</span>
+                </div>
+                <h3 class="font-serif font-bold text-lg text-brand-forest mb-2">Świadoma praca</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Zrozumienie biomechaniki ruchu, właściwego dosiadu oraz oddziaływania pomocy jeździeckich bez użycia siły.
+                </p>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-sand hover:shadow-md transition-shadow">
+                <div class="w-10 h-10 rounded-xl bg-brand-sage/10 text-brand-sageDark flex items-center justify-center mb-4">
+                  <span class="font-bold">✔</span>
+                </div>
+                <h3 class="font-serif font-bold text-lg text-brand-forest mb-2">Szacunek i zaufanie</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Budowanie obustronnego poczucia bezpieczeństwa, które jest podstawą pokonywania wszelkich trudności.
+                </p>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-sand hover:shadow-md transition-shadow">
+                <div class="w-10 h-10 rounded-xl bg-brand-sage/10 text-brand-sageDark flex items-center justify-center mb-4">
+                  <span class="font-bold">✔</span>
+                </div>
+                <h3 class="font-serif font-bold text-lg text-brand-forest mb-2">Odpowiedzialny kontakt</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Kompleksowa pielęgnacja, przygotowanie konia do jazdy oraz poznanie jego potrzeb gatunkowych i fizjologicznych.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- Beautiful terracotta highlight quote card -->
+            <div class="bg-brand-terracotta/10 border-l-4 border-brand-terracotta p-6 rounded-r-2xl mt-8">
+              <p class="font-serif italic text-base sm:text-lg text-brand-woodDark leading-relaxed">
+                "Wierzymy, że najlepsze efekty powstają wtedy, gdy koń i człowiek tworzą prawdziwy zespół, oparty na obustronnej sympatii i jasnych zasadach."
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Column 2: Gorgeous Image Side (Right) -->
+          <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+            <div class="relative w-full max-w-sm lg:max-w-none">
+              
+              <!-- Frame details -->
+              <div class="absolute -inset-3 bg-brand-wood/10 rounded-[2rem] transform -rotate-2 pointer-events-none"></div>
+              
+              <div class="relative rounded-[2rem] overflow-hidden shadow-xl border-4 border-white aspect-[3/4]">
+                <img src="https://i.ibb.co/qFx9Z0dD/495336914-1254324966701561-1851471425538368237-n.jpg" alt="Partnerstwo człowiek i koń" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                
+                <!-- Overlay label inside image -->
+                <div class="absolute bottom-6 left-6 right-6 text-white">
+                  <p class="text-xs uppercase tracking-widest text-brand-sageLight font-bold mb-1">Nasze credo</p>
+                  <p class="font-serif text-lg font-bold leading-snug">Koń to nasz nauczyciel, a nie tylko sportowy partner.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: KADRA (INSTRUCTORS) -->
+    <section id="kadra" class="py-20 md:py-28 px-4 md:px-8 bg-white reveal">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-sageDark font-extrabold block mb-2">Ekspercka wiedza</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            Profesjonalna Kadra
+          </h2>
+          <p class="text-slate-600 mt-3 font-medium">Ludzie z pasją i rzetelnym wykształceniem.</p>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Visual left side: dynamic illustration card representing professionalism -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-brand-forest to-brand-forestDark text-brand-beige p-10 rounded-[2rem] shadow-xl relative overflow-hidden">
+            <div class="absolute top-[-20%] right-[-10%] w-60 h-60 rounded-full bg-brand-sage/10 blur-2xl pointer-events-none"></div>
+            
+            <span class="text-brand-sageLight uppercase tracking-widest text-xs font-bold block mb-4">Nasze kwalifikacje</span>
+            
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold leading-tight mb-6 text-white">
+              Certyfikowane szkolenia i empatia
+            </h3>
+
+            <p class="text-sm text-slate-300 leading-relaxed mb-8">
+              W Stajni Galiwa nie ma miejsca na przypadkowość. Nasi instruktorzy posiadają odpowiednie uprawnienia i wiedzę potrzebną do bezpiecznej oraz świadomej pracy z końmi.
+            </p>
+
+            <ul class="space-y-4 text-sm text-slate-200">
+              <li class="flex items-start gap-3">
+                <span class="text-brand-sageLight mt-0.5"><i data-lucide="shield-check" class="w-4 h-4"></i></span>
+                <span>Uprawnienia instruktorskie zgodne z krajowymi normami.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-brand-sageLight mt-0.5"><i data-lucide="book-open" class="w-4 h-4"></i></span>
+                <span>Wiedza oparta na naukowych faktach o psychologii i biomechanice koni.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-brand-sageLight mt-0.5"><i data-lucide="award" class="w-4 h-4"></i></span>
+                <span>Doświadczenie w pracy z jeźdźcami w każdym wieku i stopniu zaawansowania.</span>
+              </li>
+            </ul>
+
+            <div class="mt-8 pt-8 border-t border-white/10 flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full overflow-hidden border border-brand-sage">
+                <img src="https://i.ibb.co/hRRRXv5y/305484637-497903405677058-6442504803580191705-n.jpg" alt="Znak jakości Galiwa" class="w-full h-full object-cover" />
+              </div>
+              <div>
+                <p class="text-xs text-brand-sageLight font-bold">Zaufany wybór</p>
+                <p class="text-xs text-white">Bezpieczeństwo i najwyższy standard nauczania</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right side: Core values cards grid -->
+          <div class="lg:col-span-7 space-y-6">
+            
+            <p class="text-slate-600 text-base leading-relaxed mb-6">
+              Łączymy doświadczenie praktyczne z wiedzą opartą na nauce. Stale się dokształcamy, biorąc udział w klinikach jeździeckich i szkoleniach u najlepszych specjalistów w Polsce i za granicą. Wszystko po to, aby oferować Wam lekcje na najwyższym poziomie merytorycznym.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Value card 1 -->
+              <div class="bg-brand-beige p-6 rounded-2xl border border-brand-sand">
+                <div class="w-12 h-12 rounded-xl bg-brand-forest text-brand-sageLight flex items-center justify-center mb-4">
+                  <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-brand-forest mb-2">Metody naukowe</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  Odrzucamy przestarzałe metody oparte na przymusie. Korzystamy z nowoczesnej teorii uczenia się zwierząt.
+                </p>
+              </div>
+
+              <!-- Value card 2 -->
+              <div class="bg-brand-beige p-6 rounded-2xl border border-brand-sand">
+                <div class="w-12 h-12 rounded-xl bg-brand-forest text-brand-sageLight flex items-center justify-center mb-4">
+                  <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-brand-forest mb-2">Indywidualne podejście</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  Dostosowujemy tempo nauki do możliwości psychofizycznych zarówno jeźdźca, jak i konia.
+                </p>
+              </div>
+
+              <!-- Value card 3 -->
+              <div class="bg-brand-beige p-6 rounded-2xl border border-brand-sand">
+                <div class="w-12 h-12 rounded-xl bg-brand-forest text-brand-sageLight flex items-center justify-center mb-4">
+                  <i data-lucide="shield" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-brand-forest mb-2">Pełne bezpieczeństwo</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  Dzięki zrównoważeniu naszych koni i spokojnej atmosferze, minimalizujemy ryzyko i lęki podczas zajęć.
+                </p>
+              </div>
+
+              <!-- Value card 4 -->
+              <div class="bg-brand-beige p-6 rounded-2xl border border-brand-sand">
+                <div class="w-12 h-12 rounded-xl bg-brand-forest text-brand-sageLight flex items-center justify-center mb-4">
+                  <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-brand-forest mb-2">Kameralna atmosfera</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  Szanujemy Twój czas. Lekcje odbywają się w małych grupach, co pozwala instruktorowi na pełną uwagę.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: DLA DZIECI (FOR KIDS) -->
+    <section id="dla-dzieci" class="py-20 md:py-28 px-4 md:px-8 bg-brand-sand/50 relative overflow-hidden reveal">
+      
+      <!-- Decorative circles -->
+      <div class="absolute bottom-[-10%] right-[-10%] w-96 h-96 rounded-full bg-brand-terracotta/5 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Image Column Left -->
+          <div class="lg:col-span-5 order-2 lg:order-1 flex justify-center">
+            <div class="relative w-full max-w-sm lg:max-w-none">
+              
+              <!-- Wooden Frame -->
+              <div class="absolute -inset-3 bg-brand-sage/10 rounded-[2.5rem] transform rotate-2 pointer-events-none"></div>
+              
+              <div class="relative rounded-[2.5rem] overflow-hidden shadow-xl border-4 border-white aspect-[3/4]">
+                <img src="https://i.ibb.co/dwStT6TB/614877103-1477429341057788-3375036710215266889-n.jpg" alt="Dziecko z koniem" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+                
+                <!-- Interactive Tag -->
+                <div class="absolute top-4 right-4 bg-brand-terracotta text-white px-3 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow-md">
+                  Cierpliwość & Zabawa
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Text Column Right -->
+          <div class="lg:col-span-7 order-1 lg:order-2 space-y-8">
+            
+            <div class="space-y-3">
+              <span class="text-xs uppercase tracking-widest text-brand-terracotta font-extrabold block">Najmłodsi Jeźdźcy</span>
+              <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+                Pierwszy Kontakt z Końmi
+              </h2>
+              <div class="w-16 h-1 bg-brand-terracotta mt-2 rounded-full"></div>
+            </div>
+
+            <p class="font-serif text-xl sm:text-2xl text-brand-woodDark italic">
+              Stajnia Galiwa to miejsce, gdzie dzieci mogą pokochać konie od pierwszego spotkania.
+            </p>
+
+            <div class="space-y-6 text-slate-600 leading-relaxed">
+              <p>
+                Wiemy, jak ważne dla rozwoju dziecka są pierwsze wspomnienia związane ze zwierzętami. Dlatego dbamy o to, aby były one pełne ciepła, uśmiechu i absolutnego bezpieczeństwa. Oswajamy z wielkością konia, uczymy jak do niego podchodzić, jak go głaskać, karmić i pielęgnować.
+              </p>
+              
+              <p class="bg-white p-5 rounded-2xl border border-brand-sand shadow-sm text-slate-700">
+                Tworzymy bezpieczną atmosferę, w której najmłodsi uczą się cierpliwości, odpowiedzialności i szacunku do zwierząt. Poprzez zabawę i bliski kontakt z konikiem budujemy u dzieci pewność siebie oraz empatię.
+              </p>
+
+              <p>
+                Nasze programy dla dzieci (w tym popularne oprowadzanki, warsztaty i podstawy opieki nad koniem) są starannie zaplanowane tak, by nie przeciążać młodych kręgosłupów, a jednocześnie angażować zmysły, uczyć równowagi i dostarczać niezapomnianych, pozytywnych emocji.
+              </p>
+            </div>
+
+            <!-- Features Icons -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="smile" class="w-5 h-5"></i>
+                </div>
+                <span class="text-sm font-semibold text-slate-700 leading-tight">Uśmiech i bezstresowość</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <span class="text-sm font-semibold text-slate-700 leading-tight">Rozwój sensoryczny</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="baby" class="w-5 h-5"></i>
+                </div>
+                <span class="text-sm font-semibold text-slate-700 leading-tight">Opieka dopasowana</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: OPINIE (TESTIMONIALS) -->
+    <section id="opinie" class="py-20 md:py-28 px-4 md:px-8 bg-brand-beige relative reveal">
+      
+      <!-- Top Decorative shape -->
+      <div class="absolute top-10 left-10 w-24 h-24 bg-brand-sage/5 rounded-full pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-sageDark font-extrabold block mb-2">Słowa naszych gości</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            Opinie Naszych Klientów
+          </h2>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Grid of testimonials (3 provided ones) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Testimonial 1 -->
+          <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md border border-brand-sand flex flex-col justify-between relative group">
+            <!-- Absolute Quotes Icon -->
+            <div class="absolute top-6 right-6 text-brand-sage/20 group-hover:text-brand-sage/35 transition-colors">
+              <i data-lucide="quote" class="w-12 h-12"></i>
+            </div>
+            
+            <div class="space-y-4">
+              <div class="flex gap-1 text-amber-500">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+              </div>
+              <p class="text-slate-600 italic leading-relaxed text-sm pt-2">
+                "Przyjeżdżam z Mazur do córki i często obserwuję koniki ze Stajni Galiwa. Są to zwierzęta szczęśliwe, aż miło się na nie patrzy. Dziękuję za Wasze serce do tych zwierząt."
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-sand text-brand-woodDark flex items-center justify-center">
+                <i data-lucide="user" class="w-4 h-4 text-brand-woodDark"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Mama i obserwatorka koni</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md border border-brand-sand flex flex-col justify-between relative group">
+            <div class="absolute top-6 right-6 text-brand-sage/20 group-hover:text-brand-sage/35 transition-colors">
+              <i data-lucide="quote" class="w-12 h-12"></i>
+            </div>
+            
+            <div class="space-y-4">
+              <div class="flex gap-1 text-amber-500">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+              </div>
+              <p class="text-slate-600 italic leading-relaxed text-sm pt-2">
+                "Wspaniali ludzie z ogromnym sercem do zwierząt ❤️ korzystaliśmy z oprowadzanek dla dzieci. Przemiła atmosfera, zadbane piękne konie. Serdecznie polecam Stajnię Galiwa."
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-sand text-brand-woodDark flex items-center justify-center">
+                <i data-lucide="user" class="w-4 h-4 text-brand-woodDark"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Mama Oli i Tomka</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md border border-brand-sand flex flex-col justify-between relative group">
+            <div class="absolute top-6 right-6 text-brand-sage/20 group-hover:text-brand-sage/35 transition-colors">
+              <i data-lucide="quote" class="w-12 h-12"></i>
+            </div>
+            
+            <div class="space-y-4">
+              <div class="flex gap-1 text-amber-500">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-500"></i>
+              </div>
+              <p class="text-slate-600 italic leading-relaxed text-sm pt-2">
+                "Cudowne miejsce w atmosferze rodzinnej, gdzie czas płynie wolniej. Tu moja córka pokochała konie a syn przezwyciężył strach. Polecam z całego serca."
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-sand text-brand-woodDark flex items-center justify-center">
+                <i data-lucide="user" class="w-4 h-4 text-brand-woodDark"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Tata Hani i Michała</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Trust Box -->
+        <div class="mt-12 text-center">
+          <p class="text-xs text-slate-500 font-medium">
+            Więcej opinii i relacji z życia naszej stajni znajdziesz na naszym profilu 
+            <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="text-brand-woodDark hover:text-brand-sage underline font-semibold inline-flex items-center gap-1">
+              Facebook <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: GALERIA (GALLERY WITH EXPANSE AND LIGHTBOX) -->
+    <section id="galeria" class="py-20 md:py-28 px-4 md:px-8 bg-white reveal">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-sageDark font-extrabold block mb-2">Nasze wspomnienia</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            Galeria Stajni Galiwa
+          </h2>
+          <p class="text-slate-600 mt-3 font-medium">Kliknij dowolne zdjęcie, by otworzyć je w trybie pełnoekranowym.</p>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Gallery Grid (Vite Lazy Load + Modal Lightbox integration) -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Image 1 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="0" data-src="https://i.ibb.co/qFx9Z0dD/495336914-1254324966701561-1851471425538368237-n.jpg">
+            <img src="https://i.ibb.co/qFx9Z0dD/495336914-1254324966701561-1851471425538368237-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="1" data-src="https://i.ibb.co/PGDF2gRk/495998703-1254381510029240-3973372644610777607-n.jpg">
+            <img src="https://i.ibb.co/PGDF2gRk/495998703-1254381510029240-3973372644610777607-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="2" data-src="https://i.ibb.co/S4vXZRYy/496128302-1254387086695349-2954821425947191454-n.jpg">
+            <img src="https://i.ibb.co/S4vXZRYy/496128302-1254387086695349-2954821425947191454-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="3" data-src="https://i.ibb.co/G3p9ZSwL/503650901-1272665431534181-6381561511981424670-n.jpg">
+            <img src="https://i.ibb.co/G3p9ZSwL/503650901-1272665431534181-6381561511981424670-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 5 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="4" data-src="https://i.ibb.co/Tq8PgVyF/610957663-1470976831703039-2279082048280000877-n.jpg">
+            <img src="https://i.ibb.co/Tq8PgVyF/610957663-1470976831703039-2279082048280000877-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="5" data-src="https://i.ibb.co/dwStT6TB/614877103-1477429341057788-3375036710215266889-n.jpg">
+            <img src="https://i.ibb.co/dwStT6TB/614877103-1477429341057788-3375036710215266889-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- EXTRA IMAGES (Hidden initially, shown after "See More" is clicked) -->
+          
+          <!-- Image 7 -->
+          <div class="gallery-item extra-item hidden overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="6" data-src="https://i.ibb.co/Kjppk5KF/615342600-1477429387724450-8748426022230603568-n.jpg">
+            <img src="https://i.ibb.co/Kjppk5KF/615342600-1477429387724450-8748426022230603568-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 8 -->
+          <div class="gallery-item extra-item hidden overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="7" data-src="https://i.ibb.co/B2mMqz2Z/615389152-1477429441057778-4609705661887887958-n.jpg">
+            <img src="https://i.ibb.co/B2mMqz2Z/615389152-1477429441057778-4609705661887887958-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 9 -->
+          <div class="gallery-item extra-item hidden overflow-hidden rounded-2xl shadow-sm border border-brand-sand aspect-square relative group cursor-pointer" data-index="8" data-src="https://i.ibb.co/ds76H3M4/710556768-1610230354444352-2898670698106234968-n.jpg">
+            <img src="https://i.ibb.co/ds76H3M4/710556768-1610230354444352-2898670698106234968-n.jpg" alt="Stajnia Galiwa Galeria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <!-- Hover Overlay -->
+            <div class="absolute inset-0 bg-brand-forest/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <div class="text-white bg-white/20 p-4 rounded-full backdrop-blur-sm scale-90 group-hover:scale-100 transition-transform duration-300">
+                <i data-lucide="zoom-in" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Toggle See More Button -->
+        <div class="mt-12 text-center">
+          <button id="toggle-gallery-btn" class="inline-flex items-center gap-2 bg-brand-sand hover:bg-brand-sage/20 text-brand-forest px-8 py-3.5 rounded-full font-semibold text-sm transition-all shadow-sm border border-brand-sandDark/40">
+            <span id="btn-text">Zobacz więcej zdjęć</span>
+            <i id="btn-icon" data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: KONTAKT (CONTACT & INTERACTIVE MAP) -->
+    <section id="kontakt" class="py-20 md:py-28 px-4 md:px-8 bg-brand-sand/30 relative reveal">
+      
+      <div class="max-w-7xl mx-auto relative z-10">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-brand-woodDark font-extrabold block mb-2">Zapraszamy do kontaktu</span>
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-brand-forest tracking-tight">
+            Skontaktuj Się Z Nami
+          </h2>
+          <p class="text-slate-600 mt-3 font-medium">Odpowiemy na wszystkie Twoje pytania z radością.</p>
+          <div class="w-16 h-1 bg-brand-wood mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Contact Form & Info (Left side - 7 cols) -->
+          <div class="lg:col-span-7 bg-white p-8 md:p-10 rounded-3xl shadow-md border border-brand-sand space-y-8">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              
+              <!-- Address Box -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-brand-sage/10 text-brand-sageDark flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-xs text-brand-woodDark uppercase tracking-wider mb-1">Adres</h4>
+                  <p class="text-slate-700 text-sm leading-normal">
+                    Janiny 75a<br/>
+                    Skrzeszew 05-124
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone Box -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-brand-sage/10 text-brand-sageDark flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-xs text-brand-woodDark uppercase tracking-wider mb-1">Telefon</h4>
+                  <a href="tel:+48691022322" class="text-slate-700 text-sm leading-normal hover:text-brand-sage hover:underline block">
+                    691 022 322
+                  </a>
+                  <span class="text-[10px] text-slate-400 block mt-0.5">Zadzwoń lub wyślij SMS</span>
+                </div>
+              </div>
+
+              <!-- Email Box -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-brand-sage/10 text-brand-sageDark flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-xs text-brand-woodDark uppercase tracking-wider mb-1">Email</h4>
+                  <a href="mailto:stajnia.galiwa@gmail.com" class="text-slate-700 text-sm leading-normal hover:text-brand-sage hover:underline block break-all">
+                    stajnia.galiwa@gmail.com
+                  </a>
+                </div>
+              </div>
+
+            </div>
+
+
+
+            <!-- Facebook CTA -->
+            <div class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-center gap-4">
+              <div class="text-center sm:text-left">
+                <p class="font-bold text-sm text-slate-700">Śledź nas na bieżąco!</p>
+                <p class="text-xs text-slate-500 mt-0.5">Codzienne relacje, zdjęcia i aktualności.</p>
+              </div>
+              <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-[#1877F2] hover:bg-[#1565C0] text-white px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-md hover:shadow-lg transition-all">
+                <i data-lucide="facebook" class="w-4 h-4"></i>
+                Odwiedź nasz Facebook
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Maps Integration Column (Right side - 5 cols) -->
+          <div class="lg:col-span-5 space-y-6">
+            
+            <div class="bg-white p-4 rounded-[2rem] shadow-md border border-brand-sand overflow-hidden relative group">
+              
+              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-square lg:aspect-[4/5] border border-slate-100">
+                <!-- Google Maps Embed exactly as provided -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.5905312358886!2d20.84057331268564!3d52.468442739928236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ebbbfd7446b85%3A0xdf3f516995e585ed!2sJaniny%2075a%2C%2005-124%20Skrzeszew!5e0!3m2!1spl!2spl!4v1783598883454!5m2!1spl!2spl" width="100%" height="100%" style="border:0; min-height: 380px;" allowfullscreen="" loading="lazy"></iframe>
+              </div>
+
+              <!-- Map Overlay info card -->
+              <div class="mt-4 p-4 bg-brand-beige rounded-xl flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-sage/20 text-brand-sageDark flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="navigation" class="w-4 h-4"></i>
+                </div>
+                <div class="text-xs">
+                  <p class="font-bold text-brand-forest">Jak do nas dojechać?</p>
+                  <p class="text-slate-600 mt-1 leading-relaxed">
+                    Stajnia zlokalizowana jest w malowniczym Skrzeszewie (gm. Wieliszew), zaledwie kilkanaście minut drogi od Legionowa i ok. 35-40 min od Warszawy. Spokojna trasa z szybkim dojazdem.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Friendly Note Card -->
+            <div class="bg-brand-sage text-white p-8 rounded-3xl shadow-md text-center space-y-4">
+              <span class="text-3xl">🐴</span>
+              <h4 class="font-serif font-bold text-xl">Wizyty zapoznawcze</h4>
+              <p class="text-xs text-brand-beige/90 leading-relaxed max-w-sm mx-auto">
+                Zależy nam na spokoju naszych koni i komforcie prowadzonych lekcji. Uprzejmie prosimy o <strong>wcześniejszy kontakt telefoniczny</strong> przed planowaną wizytą. Dziękujemy!
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PREMIUM LIGHTBOX / MODAL FOR IMAGES -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-md hidden flex-col justify-between p-4 md:p-8 animate-fade-in">
+      
+      <!-- Top controls -->
+      <div class="flex justify-between items-center text-white w-full max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+          <span class="font-serif font-bold tracking-tight text-brand-sageLight">Stajnia Galiwa</span>
+          <span class="text-white/30 text-xs">|</span>
+          <span id="lightbox-counter" class="text-xs font-mono tracking-widest text-white/70">1 / 9</span>
+        </div>
+        <button id="lightbox-close" class="p-3 bg-white/10 hover:bg-white/20 rounded-full transition-colors cursor-pointer text-white focus:outline-none" aria-label="Zamknij galerię">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Main Viewer Area -->
+      <div class="flex items-center justify-between w-full max-w-7xl mx-auto h-[70vh] relative">
+        
+        <!-- Previous Button -->
+        <button id="lightbox-prev" class="absolute left-0 md:relative z-10 p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors cursor-pointer focus:outline-none" aria-label="Poprzednie zdjęcie">
+          <i data-lucide="chevron-left" class="w-6 h-6"></i>
+        </button>
+
+        <!-- Image Wrapper with zoom effect -->
+        <div class="w-full h-full flex items-center justify-center p-2 max-w-3xl mx-auto overflow-hidden">
+          <img id="lightbox-img" src="" alt="Pełny widok zdjęcia" class="max-h-full max-w-full rounded-xl object-contain shadow-2xl transition-all duration-300 transform scale-100" />
+        </div>
+
+        <!-- Next Button -->
+        <button id="lightbox-next" class="absolute right-0 md:relative z-10 p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors cursor-pointer focus:outline-none" aria-label="Następne zdjęcie">
+          <i data-lucide="chevron-right" class="w-6 h-6"></i>
+        </button>
+
+      </div>
+
+      <!-- Bottom Caption Bar -->
+      <div class="w-full max-w-2xl mx-auto text-center pb-4 text-white">
+        <p class="text-[10px] text-white/40 uppercase tracking-widest mt-2 font-semibold">Użyj strzałek ← → na klawiaturze lub przesuń palcem na telefonie</p>
+      </div>
+
+    </div>
+
+    <!-- FOOTER WITH ELEGANT FINISH -->
+    <footer class="bg-brand-forest text-brand-beige pt-16 pb-8 px-4 md:px-8 border-t border-brand-sageDark">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-brand-sageDark/50">
+        
+        <!-- Column 1: Brand (4 cols) -->
+        <div class="md:col-span-4 space-y-5">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-full overflow-hidden border border-brand-sageLight/50">
+              <img src="https://i.ibb.co/hRRRXv5y/305484637-497903405677058-6442504803580191705-n.jpg" alt="Stajnia Galiwa" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="block font-serif text-2xl font-bold tracking-tight text-white leading-none">Stajnia Galiwa</span>
+              <span class="block text-[9px] uppercase tracking-widest text-brand-sageLight mt-0.5">Miejsce z miłości do koni</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed max-w-xs">
+            Nasza kameralna stajnia powstała z głębokiej pasji. Tworzymy bezpieczną i spokojną oazę, w której człowiek i koń mogą rozwijać się w harmonii oraz wzajemnym zrozumieniu.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-full bg-brand-forestDark hover:bg-brand-sage text-brand-beige transition-colors shadow-inner" title="Profil na Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <span class="text-xs text-slate-400">Dołącz do nas na Facebooku!</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links (3 cols) -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="font-serif font-bold text-sm uppercase tracking-wider text-brand-sageLight">Szybkie Linki</h4>
+          <ul class="space-y-2.5 text-xs text-slate-300">
+            <li><a href="#o-nas" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> O Stajni</a></li>
+            <li><a href="#nasze-podejscie" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> Jeździectwo Relacyjne</a></li>
+            <li><a href="#kadra" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> Nasza Kadra</a></li>
+            <li><a href="#dla-dzieci" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> Pierwszy Kontakt</a></li>
+            <li><a href="#opinie" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> Opinie Gości</a></li>
+            <li><a href="#galeria" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-sage"></span> Galeria Zdjęć</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info (3 cols) -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="font-serif font-bold text-sm uppercase tracking-wider text-brand-sageLight">Dane Kontaktowe</h4>
+          <ul class="space-y-3 text-xs text-slate-300">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-sageLight flex-shrink-0 mt-0.5"></i>
+              <span>
+                <strong>Adres:</strong><br/>
+                Janiny 75a<br/>
+                Skrzeszew 05-124
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-sageLight flex-shrink-0"></i>
+              <a href="tel:+48691022322" class="hover:text-white transition-colors">691 022 322</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-sageLight flex-shrink-0"></i>
+              <a href="mailto:stajnia.galiwa@gmail.com" class="hover:text-white transition-colors">stajnia.galiwa@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Slogan & Heart (2 cols) -->
+        <div class="md:col-span-2 flex flex-col items-center md:items-end justify-center text-center md:text-right space-y-3">
+          <span class="text-4xl">🍎</span>
+          <p class="font-serif italic text-sm text-brand-sageLight">Galiwa</p>
+          <p class="text-[10px] text-slate-400">Wyjątkowa odmiana jabłek & niezwykła przyjaźń dwóch klaczy.</p>
+        </div>
+
+      </div>
+
+      <!-- Copyright & Credits -->
+      <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 Stajnia Galiwa. Wszelkie prawa zastrzeżone.</p>
+        <p class="flex items-center gap-1.5">
+          Stworzone z pasji do koni i natury 🐴 ❤️
+        </p>
+      </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT LOGIC (No libraries, custom vanilla excellence) -->
+    <script>
+      // 1. Initialize Lucide Icons
+      lucide.createIcons();
+
+      // 2. Sticky Header scroll behavior
+      const header = document.getElementById('main-header');
+      const topBar = document.getElementById('top-bar');
+      
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 40) {
+          header.classList.add('shadow-md', 'border-brand-sand', 'bg-white/95');
+          header.classList.remove('bg-brand-beige/95', 'border-transparent');
+        } else {
+          header.classList.remove('shadow-md', 'border-brand-sand', 'bg-white/95');
+          header.classList.add('bg-brand-beige/95', 'border-transparent');
+        }
+      });
+
+      // 3. Mobile Navigation Drawer Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          mobileBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6 text-brand-sageDark"></i>';
+        } else {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6 text-brand-forest"></i>';
+        }
+        lucide.createIcons();
+      });
+
+      // Close mobile menu when clicking a link
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6 text-brand-forest"></i>';
+          lucide.createIcons();
+        });
+      });
+
+      // 4. Scroll Reveal (Intersection Observer)
+      const reveals = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      reveals.forEach(el => {
+        el.classList.add('reveal');
+        revealObserver.observe(el);
+      });
+
+      // 5. Gallery Expanse "See More" / "Zobacz Więcej"
+      const toggleGalleryBtn = document.getElementById('toggle-gallery-btn');
+      const extraItems = document.querySelectorAll('.extra-item');
+      const btnText = document.getElementById('btn-text');
+      const btnIcon = document.getElementById('btn-icon');
+      let galleryExpanded = false;
+
+      toggleGalleryBtn.addEventListener('click', () => {
+        galleryExpanded = !galleryExpanded;
+        
+        extraItems.forEach(item => {
+          if (galleryExpanded) {
+            item.classList.remove('hidden');
+            item.classList.add('animate-fade-in');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+
+        if (galleryExpanded) {
+          btnText.textContent = 'Pokaż mniej zdjęć';
+          btnIcon.setAttribute('data-lucide', 'chevron-up');
+        } else {
+          btnText.textContent = 'Zobacz więcej zdjęć';
+          btnIcon.setAttribute('data-lucide', 'chevron-down');
+          // Smooth scroll back to gallery top so user is not lost
+          document.getElementById('galeria').scrollIntoView({ behavior: 'smooth' });
+        }
+        lucide.createIcons();
+      });
+
+      // 6. Interactive Lightbox (Fullscreen Image Viewer)
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCounter = document.getElementById('lightbox-counter');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      
+      let currentImageIndex = 0;
+      const allImages = Array.from(galleryItems).map(item => ({
+        src: item.getAttribute('data-src')
+      }));
+
+      function updateLightbox() {
+        lightboxImg.style.opacity = '0';
+        lightboxImg.style.transform = 'scale(0.95)';
+        
+        setTimeout(() => {
+          lightboxImg.src = allImages[currentImageIndex].src;
+          lightboxCounter.textContent = `${currentImageIndex + 1} / ${allImages.length}`;
+          
+          lightboxImg.onload = () => {
+            lightboxImg.style.opacity = '1';
+            lightboxImg.style.transform = 'scale(1)';
+          };
+        }, 150);
+      }
+
+      galleryItems.forEach(item => {
+        item.addEventListener('click', () => {
+          currentImageIndex = parseInt(item.getAttribute('data-index'));
+          updateLightbox();
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+          document.body.style.overflow = 'hidden'; // Lock background scroll
+        });
+      });
+
+      lightboxClose.addEventListener('click', () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = ''; // Restore scroll
+      });
+
+      lightboxPrev.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentImageIndex = (currentImageIndex - 1 + allImages.length) % allImages.length;
+        updateLightbox();
+      });
+
+      lightboxNext.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentImageIndex = (currentImageIndex + 1) % allImages.length;
+        updateLightbox();
+      });
+
+      // Keyboard Controls for Lightbox
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('hidden')) {
+          if (e.key === 'Escape') {
+            lightboxClose.click();
+          } else if (e.key === 'ArrowLeft') {
+            lightboxPrev.click();
+          } else if (e.key === 'ArrowRight') {
+            lightboxNext.click();
+          }
+        }
+      });
+
+      // Swipe Gestures for Mobile Lightbox
+      let touchStartX = 0;
+      let touchEndX = 0;
+      
+      lightbox.addEventListener('touchstart', e => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      
+      lightbox.addEventListener('touchend', e => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+      }, { passive: true });
+      
+      function handleSwipe() {
+        if (touchEndX < touchStartX - 50) {
+          // Swiped Left -> Show Next
+          lightboxNext.click();
+        }
+        if (touchEndX > touchStartX + 50) {
+          // Swiped Right -> Show Previous
+          lightboxPrev.click();
+        }
+      }
+
+      // Close lightbox when clicking the dark backdrop area
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox || e.target.id === 'lightbox-img' || e.target.closest('#lightbox-img') === null) {
+          if (e.target !== lightboxPrev && e.target !== lightboxNext && !lightboxPrev.contains(e.target) && !lightboxNext.contains(e.target)) {
+            lightboxClose.click();
+          }
+        }
+      });
+
+
+
+    </script>
+
+  </body>
+</html>

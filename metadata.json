@@ -1,0 +1,6 @@
+{
+  "name": "Stajnia Galiwa",
+  "description": "Elegancka, nowoczesna strona wizytówkowa dla kameralnej stajni koni w Skrzeszewie. Miejsce stworzone z miłości do koni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
