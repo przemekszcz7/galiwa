@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" class="scroll-smooth">
+<html lang="pl" class="scroll-smooth overflow-x-hidden">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -64,6 +64,13 @@
 
     <!-- Custom Premium Styles -->
     <style>
+      /* Prevent horizontal scrolling globally */
+      html, body {
+        overflow-x: hidden;
+        width: 100%;
+        position: relative;
+      }
+
       /* Smooth transitions for links */
       a, button {
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -111,10 +118,44 @@
         background-image: radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 0);
         background-size: 24px 24px;
       }
+
+      /* Premium Mobile Menu Animations */
+      @keyframes mobileMenuFadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      @keyframes mobileLinkSlideIn {
+        from {
+          opacity: 0;
+          transform: translateX(-16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .mobile-menu-active {
+        display: flex !important;
+        animation: mobileMenuFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      .mobile-menu-active .mobile-link,
+      .mobile-menu-active .mobile-footer-item {
+        opacity: 0;
+        animation: mobileLinkSlideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
     </style>
   </head>
   
-  <body class="bg-brand-beige text-slate-800 font-sans antialiased bg-grain selection:bg-brand-sage/30 selection:text-brand-forest">
+  <body class="bg-brand-beige text-slate-800 font-sans antialiased bg-grain selection:bg-brand-sage/30 selection:text-brand-forest overflow-x-hidden">
 
     <!-- Top Info Bar -->
     <div id="top-bar" class="bg-brand-forest text-brand-beige/90 text-xs py-2 px-4 border-b border-white/5 hidden md:block">
@@ -191,18 +232,18 @@
       </div>
 
       <!-- Mobile Navigation Drawer -->
-      <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full bg-brand-beige border-b border-brand-sand shadow-lg py-6 px-4 flex flex-col gap-4 animate-fade-in z-50">
-        <a href="#o-nas" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">O nas</a>
-        <a href="#nasze-podejscie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Podejście</a>
-        <a href="#kadra" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Instruktorzy</a>
-        <a href="#dla-dzieci" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Dla dzieci</a>
-        <a href="#opinie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Opinie</a>
-        <a href="#galeria" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Galeria</a>
-        <a href="#kontakt" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800">Kontakt</a>
+      <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full bg-brand-beige border-b border-brand-sand shadow-lg py-6 px-4 flex flex-col gap-4 z-50">
+        <a href="#o-nas" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 50ms;">O nas</a>
+        <a href="#nasze-podejscie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 100ms;">Podejście</a>
+        <a href="#kadra" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 150ms;">Instruktorzy</a>
+        <a href="#dla-dzieci" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 200ms;">Dla dzieci</a>
+        <a href="#opinie" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 250ms;">Opinie</a>
+        <a href="#galeria" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 300ms;">Galeria</a>
+        <a href="#kontakt" class="mobile-link text-base font-semibold py-2 px-3 hover:bg-brand-sand rounded-xl text-slate-800" style="animation-delay: 350ms;">Kontakt</a>
         
-        <div class="h-px bg-slate-200 my-2"></div>
+        <div class="h-px bg-slate-200 my-2 mobile-footer-item" style="animation-delay: 400ms;"></div>
         
-        <div class="flex items-center justify-between gap-4 py-2 px-3">
+        <div class="flex items-center justify-between gap-4 py-2 px-3 mobile-footer-item" style="animation-delay: 450ms;">
           <a href="https://www.facebook.com/StajniaGaliwa" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-700 font-medium">
             <i data-lucide="facebook" class="w-5 h-5 text-blue-600"></i>
             Nasz Facebook
@@ -225,7 +266,7 @@
       <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center relative z-10">
         
         <!-- Text side -->
-        <div class="lg:col-span-7 flex flex-col justify-center order-2 lg:order-1 text-center lg:text-left">
+        <div class="lg:col-span-7 flex flex-col justify-center order-1 lg:order-1 text-center lg:text-left">
           
           <!-- Subtle Top Label -->
           <div class="inline-flex items-center justify-center lg:justify-start gap-2 mb-6 self-center lg:self-start bg-brand-sage/10 text-brand-sageDark px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider shadow-sm">
@@ -273,7 +314,7 @@
         </div>
 
         <!-- Image Side with artistic styling -->
-        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center relative">
+        <div class="lg:col-span-5 order-2 lg:order-2 flex justify-center relative">
           
           <!-- Background frame borders -->
           <div class="absolute inset-0 bg-brand-woodLight/10 rounded-[2.5rem] transform rotate-3 scale-105 pointer-events-none"></div>
@@ -1299,8 +1340,10 @@
         const isHidden = mobileMenu.classList.contains('hidden');
         if (isHidden) {
           mobileMenu.classList.remove('hidden');
+          mobileMenu.classList.add('mobile-menu-active');
           mobileBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6 text-brand-sageDark"></i>';
         } else {
+          mobileMenu.classList.remove('mobile-menu-active');
           mobileMenu.classList.add('hidden');
           mobileBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6 text-brand-forest"></i>';
         }
@@ -1311,6 +1354,7 @@
       const mobileLinks = document.querySelectorAll('.mobile-link');
       mobileLinks.forEach(link => {
         link.addEventListener('click', () => {
+          mobileMenu.classList.remove('mobile-menu-active');
           mobileMenu.classList.add('hidden');
           mobileBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6 text-brand-forest"></i>';
           lucide.createIcons();
